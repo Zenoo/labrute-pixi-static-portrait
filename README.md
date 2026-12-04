@@ -73,7 +73,7 @@ Idle caches are bounded to 256 base entries / 32 MiB globally and 128 variants /
 
 ## Generate from the static SWF
 
-Prerequisites: Node 20+, Java 17+, and PowerShell `Expand-Archive` on Windows or `unzip` elsewhere. Browser validation uses Node 22+ (global WebSocket) and an installed Chromium browser; CI uses Node 24.
+Install the development tools with Node 22.15+ on the Node 22 line or Node 24 LTS. SWF generation also requires Java 17 or later and PowerShell `Expand-Archive` on Windows or `unzip` elsewhere. Browser validation requires an installed Chromium browser. CI uses Node 24.
 
 ```sh
 npm ci

@@ -26,9 +26,9 @@ function writeIfChanged(filename, contents) {
 
 /** Preserve authored stroke widths and track the vector origin used by the renderer. */
 function readArtwork(id, kind) {
-  let svg = restoreStrokeWidths(
-    fs.readFileSync(path.join(exportDirectory, kind, `${id}.svg`), 'utf8'),
-  );
+  // FFDec uses platform line endings. Match the repository's LF SVG files.
+  const exportedSvg = fs.readFileSync(path.join(exportDirectory, kind, `${id}.svg`), 'utf8');
+  let svg = restoreStrokeWidths(exportedSvg.replace(/\r\n/g, '\n'));
   artworkFiles.set(id, svg);
   const match = svg.match(/<g transform="matrix\(1\.0, 0\.0, 0\.0, 1\.0, ([^,]+), ([^)]+)\)">/);
 

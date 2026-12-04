@@ -189,7 +189,7 @@ export function borrowColoredTexture(
   let entry = cache.variants.get(key);
   if (!entry) {
     const sprite = new Sprite(base);
-    const filters = createPlacementFilters({ name: 'color' }, color);
+    const filters = createPlacementFilters({}, color);
     sprite.filters = filters;
     let texture: Texture;
 

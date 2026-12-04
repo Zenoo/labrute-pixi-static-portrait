@@ -3,7 +3,11 @@ import type { FramePart } from './common';
 import { createFlashGlowFilter } from './flashGlowFilter';
 
 /** Flash uses additive RGB offsets, including for its named color slots. */
-export function createPlacementFilters(placement: FramePart, color?: string, scale = 1): Filter[] {
+export function createPlacementFilters(
+  placement: Pick<FramePart, 'colorTransform' | 'filters'>,
+  color?: string,
+  scale = 1,
+): Filter[] {
   const filters: Filter[] = [];
   const multiply = color ? [1, 1, 1, 1] : placement.colorTransform?.multiply ?? [1, 1, 1, 1];
   const add = [...(placement.colorTransform?.add ?? [0, 0, 0, 0])];
