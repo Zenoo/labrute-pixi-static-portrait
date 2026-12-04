@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.2](https://github.com/Zenoo/labrute-pixi-static-portrait/compare/v1.1.1...v1.1.2) (2026-12-04)
+
+
+### Bug Fixes
+
+* Update vuln deps ([34f7a3a](https://github.com/Zenoo/labrute-pixi-static-portrait/commit/34f7a3a9e7952fb3daa4823c03b31b356698d4fe))
+
 ## [1.1.1](https://github.com/Zenoo/labrute-pixi-static-portrait/compare/v1.1.0...v1.1.1) (2026-11-01)
 
 
