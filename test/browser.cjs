@@ -46,10 +46,27 @@ async function checkPlayground() {
 
   change('facing', 'right');
   change('scale', '2');
+  const hat = document.getElementById('santa-hat');
+  const hasHat = () => window.portraitPlayground.display.svgs.some((s) => s.label === 'santaHat');
+  if (hat.checked || hasHat()) {
+    throw new Error('Santa hat must be opt-in');
+  }
+  hat.click();
   await waitReady();
+  if (!hasHat()) {
+    throw new Error('Missing Santa hat on female portrait');
+  }
 
   change('gender', 'male');
   await waitReady();
+  if (!hat.checked || !hasHat()) {
+    throw new Error('Gender change removed the Santa hat');
+  }
+  hat.click();
+  await waitReady();
+  if (hasHat()) {
+    throw new Error('Santa hat remained after toggling off');
+  }
 
   if (
     document.getElementById('facing').value !== 'right' ||

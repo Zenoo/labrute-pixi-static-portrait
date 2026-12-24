@@ -1,6 +1,6 @@
 import { Symbol460, Symbol752 } from './symbol-data.cjs';
 export { Symbol1, Symbol10, Symbol100, Symbol101, Symbol102, Symbol103, Symbol104, Symbol105, Symbol106, Symbol107, Symbol108, Symbol109, Symbol11, Symbol110, Symbol111, Symbol112, Symbol113, Symbol114, Symbol115, Symbol116, Symbol117, Symbol118, Symbol119, Symbol12, Symbol120, Symbol121, Symbol122, Symbol123, Symbol124, Symbol125, Symbol126, Symbol127, Symbol128, Symbol129, Symbol13, Symbol130, Symbol131, Symbol132, Symbol133, Symbol134, Symbol135, Symbol136, Symbol137, Symbol138, Symbol139, Symbol14, Symbol140, Symbol141, Symbol142, Symbol143, Symbol144, Symbol145, Symbol146, Symbol147, Symbol148, Symbol149, Symbol15, Symbol150, Symbol151, Symbol152, Symbol153, Symbol154, Symbol155, Symbol156, Symbol157, Symbol158, Symbol159, Symbol16, Symbol160, Symbol161, Symbol162, Symbol163, Symbol164, Symbol165, Symbol166, Symbol167, Symbol168, Symbol169, Symbol17, Symbol170, Symbol171, Symbol172, Symbol173, Symbol174, Symbol175, Symbol176, Symbol177, Symbol178, Symbol179, Symbol18, Symbol180, Symbol181, Symbol182, Symbol183, Symbol184, Symbol185, Symbol186, Symbol187, Symbol188, Symbol189, Symbol19, Symbol190, Symbol191, Symbol192, Symbol193, Symbol194, Symbol195, Symbol196, Symbol197, Symbol198, Symbol199, Symbol20, Symbol200, Symbol201, Symbol202, Symbol203, Symbol204, Symbol205, Symbol206, Symbol207, Symbol208, Symbol209, Symbol21, Symbol210, Symbol211, Symbol212, Symbol213, Symbol214, Symbol215, Symbol216, Symbol217, Symbol218, Symbol219, Symbol22, Symbol220, Symbol221, Symbol222, Symbol223, Symbol224, Symbol225, Symbol226, Symbol227, Symbol228, Symbol229, Symbol23, Symbol230, Symbol231, Symbol232, Symbol233, Symbol234, Symbol235, Symbol236, Symbol237, Symbol238, Symbol239, Symbol24, Symbol240, Symbol241, Symbol242, Symbol243, Symbol244, Symbol245, Symbol246, Symbol247, Symbol248, Symbol249, Symbol25, Symbol250, Symbol251, Symbol252, Symbol253, Symbol254, Symbol255, Symbol256, Symbol257, Symbol258, Symbol259, Symbol26, Symbol260, Symbol261, Symbol262, Symbol263, Symbol264, Symbol265, Symbol266, Symbol267, Symbol268, Symbol269, Symbol27, Symbol270, Symbol271, Symbol272, Symbol273, Symbol274, Symbol275, Symbol276, Symbol277, Symbol278, Symbol279, Symbol28, Symbol280, Symbol281, Symbol282, Symbol283, Symbol284, Symbol285, Symbol286, Symbol287, Symbol288, Symbol289, Symbol29, Symbol290, Symbol291, Symbol292, Symbol293, Symbol294, Symbol295, Symbol296, Symbol297, Symbol298, Symbol299, Symbol3, Symbol30, Symbol300, Symbol301, Symbol302, Symbol303, Symbol304, Symbol305, Symbol306, Symbol307, Symbol308, Symbol309, Symbol31, Symbol310, Symbol311, Symbol312, Symbol313, Symbol314, Symbol315, Symbol316, Symbol317, Symbol318, Symbol319, Symbol32, Symbol320, Symbol321, Symbol322, Symbol323, Symbol324, Symbol325, Symbol326, Symbol327, Symbol328, Symbol329, Symbol33, Symbol330, Symbol331, Symbol332, Symbol333, Symbol334, Symbol335, Symbol336, Symbol337, Symbol338, Symbol339, Symbol34, Symbol340, Symbol341, Symbol342, Symbol343, Symbol344, Symbol345, Symbol346, Symbol347, Symbol348, Symbol349, Symbol35, Symbol350, Symbol351, Symbol352, Symbol353, Symbol354, Symbol355, Symbol356, Symbol357, Symbol358, Symbol359, Symbol36, Symbol360, Symbol361, Symbol362, Symbol363, Symbol364, Symbol365, Symbol366, Symbol367, Symbol368, Symbol369, Symbol37, Symbol370, Symbol371, Symbol372, Symbol373, Symbol374, Symbol375, Symbol376, Symbol377, Symbol378, Symbol379, Symbol38, Symbol380, Symbol381, Symbol382, Symbol383, Symbol384, Symbol385, Symbol386, Symbol387, Symbol388, Symbol389, Symbol39, Symbol390, Symbol391, Symbol392, Symbol393, Symbol394, Symbol395, Symbol396, Symbol397, Symbol398, Symbol399, Symbol4, Symbol40, Symbol400, Symbol401, Symbol402, Symbol403, Symbol404, Symbol405, Symbol406, Symbol407, Symbol408, Symbol409, Symbol41, Symbol410, Symbol411, Symbol412, Symbol413, Symbol414, Symbol415, Symbol416, Symbol417, Symbol418, Symbol419, Symbol42, Symbol420, Symbol421, Symbol422, Symbol423, Symbol424, Symbol425, Symbol426, Symbol427, Symbol428, Symbol429, Symbol43, Symbol430, Symbol431, Symbol432, Symbol433, Symbol434, Symbol435, Symbol436, Symbol437, Symbol438, Symbol439, Symbol44, Symbol440, Symbol441, Symbol442, Symbol443, Symbol444, Symbol445, Symbol446, Symbol447, Symbol448, Symbol449, Symbol45, Symbol450, Symbol451, Symbol452, Symbol453, Symbol454, Symbol455, Symbol456, Symbol457, Symbol458, Symbol459, Symbol46, Symbol460, Symbol461, Symbol462, Symbol463, Symbol464, Symbol465, Symbol466, Symbol467, Symbol468, Symbol469, Symbol47, Symbol470, Symbol471, Symbol472, Symbol473, Symbol474, Symbol475, Symbol476, Symbol477, Symbol478, Symbol479, Symbol48, Symbol480, Symbol481, Symbol482, Symbol483, Symbol484, Symbol485, Symbol486, Symbol487, Symbol488, Symbol489, Symbol49, Symbol490, Symbol491, Symbol492, Symbol493, Symbol494, Symbol495, Symbol496, Symbol497, Symbol498, Symbol499, Symbol5, Symbol50, Symbol500, Symbol501, Symbol502, Symbol503, Symbol504, Symbol505, Symbol506, Symbol507, Symbol508, Symbol509, Symbol51, Symbol510, Symbol511, Symbol512, Symbol513, Symbol514, Symbol515, Symbol516, Symbol517, Symbol518, Symbol519, Symbol52, Symbol520, Symbol521, Symbol522, Symbol523, Symbol524, Symbol525, Symbol526, Symbol527, Symbol528, Symbol529, Symbol53, Symbol530, Symbol531, Symbol532, Symbol533, Symbol534, Symbol535, Symbol536, Symbol537, Symbol538, Symbol539, Symbol54, Symbol540, Symbol541, Symbol542, Symbol543, Symbol544, Symbol545, Symbol546, Symbol547, Symbol548, Symbol549, Symbol55, Symbol550, Symbol551, Symbol552, Symbol553, Symbol554, Symbol555, Symbol556, Symbol557, Symbol558, Symbol559, Symbol56, Symbol560, Symbol561, Symbol562, Symbol563, Symbol564, Symbol565, Symbol566, Symbol567, Symbol568, Symbol569, Symbol57, Symbol570, Symbol571, Symbol572, Symbol573, Symbol574, Symbol575, Symbol576, Symbol577, Symbol578, Symbol579, Symbol58, Symbol580, Symbol581, Symbol582, Symbol583, Symbol584, Symbol585, Symbol586, Symbol587, Symbol588, Symbol589, Symbol59, Symbol590, Symbol591, Symbol592, Symbol593, Symbol594, Symbol595, Symbol596, Symbol597, Symbol598, Symbol599, Symbol6, Symbol60, Symbol600, Symbol601, Symbol602, Symbol603, Symbol604, Symbol605, Symbol606, Symbol607, Symbol608, Symbol609, Symbol61, Symbol610, Symbol611, Symbol612, Symbol613, Symbol614, Symbol615, Symbol616, Symbol617, Symbol618, Symbol619, Symbol62, Symbol620, Symbol621, Symbol622, Symbol623, Symbol624, Symbol625, Symbol626, Symbol627, Symbol628, Symbol629, Symbol63, Symbol630, Symbol631, Symbol632, Symbol633, Symbol634, Symbol635, Symbol636, Symbol637, Symbol638, Symbol639, Symbol64, Symbol640, Symbol641, Symbol642, Symbol643, Symbol644, Symbol645, Symbol646, Symbol647, Symbol648, Symbol649, Symbol65, Symbol650, Symbol651, Symbol652, Symbol653, Symbol654, Symbol655, Symbol656, Symbol657, Symbol658, Symbol659, Symbol66, Symbol660, Symbol661, Symbol662, Symbol663, Symbol664, Symbol665, Symbol666, Symbol667, Symbol668, Symbol669, Symbol67, Symbol670, Symbol671, Symbol672, Symbol673, Symbol674, Symbol675, Symbol676, Symbol677, Symbol678, Symbol679, Symbol68, Symbol680, Symbol681, Symbol682, Symbol683, Symbol684, Symbol685, Symbol686, Symbol687, Symbol688, Symbol689, Symbol69, Symbol690, Symbol691, Symbol692, Symbol693, Symbol694, Symbol695, Symbol696, Symbol697, Symbol698, Symbol699, Symbol7, Symbol70, Symbol700, Symbol701, Symbol702, Symbol703, Symbol704, Symbol705, Symbol706, Symbol707, Symbol708, Symbol709, Symbol71, Symbol710, Symbol711, Symbol712, Symbol713, Symbol714, Symbol715, Symbol716, Symbol717, Symbol718, Symbol719, Symbol72, Symbol720, Symbol721, Symbol722, Symbol723, Symbol724, Symbol725, Symbol726, Symbol727, Symbol728, Symbol729, Symbol73, Symbol730, Symbol731, Symbol732, Symbol733, Symbol734, Symbol735, Symbol736, Symbol737, Symbol738, Symbol739, Symbol74, Symbol740, Symbol741, Symbol742, Symbol743, Symbol744, Symbol745, Symbol746, Symbol747, Symbol748, Symbol749, Symbol75, Symbol750, Symbol751, Symbol752, Symbol753, Symbol76, Symbol77, Symbol78, Symbol79, Symbol8, Symbol80, Symbol81, Symbol82, Symbol83, Symbol84, Symbol85, Symbol86, Symbol87, Symbol88, Symbol89, Symbol9, Symbol90, Symbol91, Symbol92, Symbol93, Symbol94, Symbol95, Symbol96, Symbol97, Symbol98, Symbol99 } from './symbol-data.cjs';
-import { Filter, ColorMatrixFilter, BlurFilter, Assets, Sprite, Rectangle, Container, Matrix } from 'pixi.js';
+import { Filter, ColorMatrixFilter, BlurFilter, Assets, Sprite, Rectangle, Container, Graphics, Matrix } from 'pixi.js';
 import { OutlineFilter } from 'pixi-filters';
 
 /******************************************************************************
@@ -37,6 +37,36 @@ typeof SuppressedError === "function" ? SuppressedError : function (error, suppr
     var e = new Error(message);
     return e.name = "SuppressedError", e.error = error, e.suppressed = suppressed, e;
 };
+
+// Hat-local coordinates, with the origin 30 units below the SVG top edge.
+const santaHat = {
+    type: 'svg',
+    name: 'santaHat',
+    offset: { x: 0, y: 30 },
+    svg: `<svg xmlns="http://www.w3.org/2000/svg" width="104" height="90" viewBox="0 -30 104 90">
+  <path fill="#592239" opacity=".29" d="M12 41 Q32 27 75 46 L73 54 Q67 57 59 51 L60 54 Q49 48 39 47 L42 49 Q26 43 12 49Z"/>
+  <g stroke="#71332d" stroke-linejoin="round">
+    <path stroke-width="0.75" fill="#d72a32" d="M9 35 Q12 11 30 -5 Q45 -20 65 -21 Q82 -22 88 -6 Q94 8 91 28 L80 30 Q80 20 72 14 L76 43Z"/>
+    <path fill="#9e1931" stroke="none" d="M20 24 Q43 21 55 5 L50 16 Q68 8 72 -8 Q71 1 77 5 L73 4 Q87 11 89 25 L81 28 Q80 19 71 12 L75 41Z"/>
+    <path fill="#ff6347" stroke="none" d="M14 20 Q24 -8 57 -17 Q44 -12 32 2 L35 -5 Q22 7 14 20Z"/>
+    <path stroke-width="0.75" fill="#fff5da" d="M7 39 Q5 33 11 29 Q12 23 19 23 Q23 18 32 20 Q40 17 48 22 Q58 21 63 28 Q73 29 75 37 Q81 42 77 49 Q77 55 70 54 Q64 54 60 49 Q52 50 47 45 Q39 46 34 42 Q26 44 22 42 Q17 46 13 45 Q6 50 7 39Z"/>
+    <path fill="#d2aca0" stroke="none" d="M8 43 Q13 43 17 38 L16 42 Q23 38 29 38 L26 40 Q38 36 45 39 L41 35 Q55 42 61 39 L58 42 Q72 43 72 33 Q75 37 74 39 Q80 42 76 48 Q76 54 70 53 Q64 53 60 48 Q52 49 47 44 Q39 45 34 41 Q26 43 22 41 Q17 45 13 44 Q8 48 8 43"/>
+    <path fill="#fffef0" stroke="none" d="M10 36 Q13 25 22 25 Q29 19 41 22 Q29 23 24 30 L25 26 Q16 28 10 36"/>
+    <path stroke-width="0.75" fill="#fff5da" d="M77 23 Q76 18 82 18 Q86 13 91 17 Q99 16 98 23 Q104 28 99 32 Q100 39 93 39 Q87 44 83 39 Q76 40 77 34 Q71 29 77 23Z"/>
+    <path fill="#d2aca0" stroke="none" d="M76 30 Q83 35 86 28 L86 33 Q95 31 97 21 Q97 24 100 26 Q102 30 98 32 Q99 38 92 38 Q87 43 83 38 Q77 39 78 33Z"/>
+  </g>
+</svg>`,
+};
+/** Clip spikes under the brim, leaving room behind it for a ponytail.
+ * Supply bounds in the same unscaled coordinates as the hat, before mirroring.
+ */
+function santaHatMask(bounds, gender) {
+    const left = bounds.minX - 16;
+    const right = bounds.maxX + 16;
+    const bottom = bounds.maxY + 16;
+    const back = gender === 'female' ? bounds.minY - 16 : 43;
+    return [left, 68, 10, 38, 40, 30, 72, 40, 85, back, right, back, right, bottom, left, bottom];
+}
 
 const definitions = new WeakMap();
 const plans = new WeakMap();
@@ -767,8 +797,16 @@ class BruteDisplay {
                 }
             };
             try {
-                await populate(appearance.gender === 'male' ? Symbol460 : Symbol752, scene.root, matrixFromPlacement({ a: scale, d: scale }));
+                const transform = matrixFromPlacement({ a: scale, d: scale });
+                const portrait = appearance.santaHat ? scene.root.addChild(new Container()) : scene.root;
+                await populate(appearance.gender === 'male' ? Symbol460 : Symbol752, portrait, transform);
                 current();
+                if (appearance.santaHat) {
+                    const points = santaHatMask(portrait.getLocalBounds(), appearance.gender);
+                    portrait.mask = scene.root.addChild(new Graphics().poly(points).fill(0xffffff));
+                    await addSvg(santaHat, scene.root, transform);
+                    current();
+                }
                 if (appearance.presentation !== false) {
                     const outline = new OutlineFilter({ thickness: 2, color: 0x000000 });
                     outline.padding = 4;

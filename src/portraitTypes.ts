@@ -44,6 +44,7 @@ export interface PortraitAppearance {
   parts: BodyParts;
   colors: PortraitColors;
   facing?: Facing;
+  santaHat?: boolean;
   scale?: number;
   highlightColorName?: ColorSlot;
   /** Disable the stroke minimum, black outline, and selection highlight for source comparisons. */

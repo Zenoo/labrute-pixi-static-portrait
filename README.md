@@ -46,6 +46,7 @@ Decode application body/color strings before construction. The package takes the
 | `parts` | Nonnegative integer `p1`, `p1a`, `p1b`, `p2`, `p3`, `p4`, `p5`, `p6`, `p7`, `p7b`, `p8` |
 | `colors` | `#rrggbb` strings for `col0`, `col0a`, `col0c`, `col1`, `col1a`, `col1b`, `col1c`, `col1d`, `col2`, `col2a`, `col2b`, `col3`, `col3b`, `col4`, `col4a`, `col4b` |
 | `facing` | `'left'` by default; `'right'` mirrors the authored portrait around its origin |
+| `santaHat` | Optional boolean, adds a festive christmas hat |
 | `scale` | Positive finite display scale, default `1`; production extraction uses `3` |
 | `highlightColorName` | Optional color slot with a white selection outline |
 | `presentation` | Default `true`: strokes at least one native portrait pixel wide, black outer outline, and optional highlight. Set `false` for source fidelity captures. |

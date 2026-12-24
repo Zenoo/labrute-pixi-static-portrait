@@ -88,6 +88,7 @@ function labelForColor(key) {
 
 function syncForm() {
   $('gender').value = state.gender;
+  $('santa-hat').checked = !!state.santaHat;
   $('facing').value = state.facing;
   // Imported appearances may use a scale outside the preset dropdown choices.
   if (![...$('scale').options].some((option) => Number(option.value) === state.scale)) {
@@ -226,10 +227,15 @@ $('gender').onchange = () => {
   state = {
     ...defaultState($('gender').value),
     facing: state.facing,
+    santaHat: state.santaHat,
     scale: state.scale,
     highlightColorName: state.highlightColorName,
   };
   controls();
+  scheduleRender();
+};
+$('santa-hat').onchange = () => {
+  state.santaHat = $('santa-hat').checked;
   scheduleRender();
 };
 for (const [id, key] of [

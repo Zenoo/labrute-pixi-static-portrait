@@ -1,8 +1,9 @@
-import { Container, Matrix, Rectangle, Sprite } from 'pixi.js';
+import { Container, Graphics, Matrix, Rectangle, Sprite } from 'pixi.js';
 import type { Filter, Renderer } from 'pixi.js';
 import { OutlineFilter } from 'pixi-filters';
 import { Symbol460, Symbol752 } from './symbols/index';
 import type { FramePart, Symbol as Definition, Svg } from './common';
+import { santaHat, santaHatMask } from './santaHat';
 import type {
   BodyPart,
   BruteDisplayOptions,
@@ -377,12 +378,18 @@ export class BruteDisplay {
       };
 
       try {
-        await populate(
-          appearance.gender === 'male' ? Symbol460 : Symbol752,
-          scene.root,
-          matrixFromPlacement({ a: scale, d: scale }),
-        );
+        const transform = matrixFromPlacement({ a: scale, d: scale });
+        const portrait = appearance.santaHat ? scene.root.addChild(new Container()) : scene.root;
+
+        await populate(appearance.gender === 'male' ? Symbol460 : Symbol752, portrait, transform);
         current();
+
+        if (appearance.santaHat) {
+          const points = santaHatMask(portrait.getLocalBounds(), appearance.gender);
+          portrait.mask = scene.root.addChild(new Graphics().poly(points).fill(0xffffff));
+          await addSvg(santaHat, scene.root, transform);
+          current();
+        }
         if (appearance.presentation !== false) {
           const outline = new OutlineFilter({ thickness: 2, color: 0x000000 });
           outline.padding = 4;

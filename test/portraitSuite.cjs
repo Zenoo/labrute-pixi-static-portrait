@@ -86,6 +86,26 @@ module.exports = (api, pixi) => {
     female.destroy();
     pixi.Assets.load = load;
   });
+  test('Santa hat shares its texture and toggles without changing body selectors', async () => {
+    pixi.Assets.load = async () => texture();
+    const config = appearance('male');
+    const display = new api.BruteDisplay({ renderer, ...config, santaHat: true });
+    try {
+      await display.ready;
+      const hat = display.svgs.at(-1);
+      assert.equal(hat.label, 'santaHat');
+      const hatTexture = hat.texture;
+      await display.updateAppearance({ ...display.appearance, santaHat: false });
+      assert.ok(hat.destroyed);
+      assert.deepEqual(display.appearance.parts, config.parts);
+      assert.ok(display.svgs.every((sprite) => sprite.label !== 'santaHat'));
+      await display.updateAppearance({ ...appearance('female'), facing: 'right', santaHat: true });
+      assert.equal(display.svgs.at(-1).texture, hatTexture);
+    } finally {
+      display.destroy();
+      pixi.Assets.load = load;
+    }
+  });
   test('portrait hairlines scale with display size and DPR while source captures retain one texel', async () => {
     const requests = [];
     pixi.Assets.load = async (request) => {
