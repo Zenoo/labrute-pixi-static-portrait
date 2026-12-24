@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.0](https://github.com/Zenoo/labrute-pixi-static-portrait/compare/v1.1.2...v1.2.0) (2026-12-24)
+
+
+### Features
+
+* Add a santa hat ([768efbf](https://github.com/Zenoo/labrute-pixi-static-portrait/commit/768efbf9bf2588781a3c79a5b21164d1895ad7dd))
+
 ## [1.1.2](https://github.com/Zenoo/labrute-pixi-static-portrait/compare/v1.1.1...v1.1.2) (2026-12-04)
 
 
